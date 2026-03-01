@@ -1,0 +1,41 @@
+.services {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 60px;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  padding: 40px;
+  border: 1px solid #eee;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #ffb600;
+  color: #1a1a1a;
+  transform: translateY(-10px);
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

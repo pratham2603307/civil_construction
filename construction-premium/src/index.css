@@ -1,0 +1,17 @@
+/* =========================
+   LIGHT MODE (DEFAULT)
+========================= */
+:root {
+  --yellow: #ffb600;
+
+  --bg-primary: #ffffff;
+  --header-top-bg: #1a1a1a;
+
+  --text-primary: #1a1a1a;
+  --text-inverse: #ffffff;
+}
+
+body {
+  transition: background 0.3s ease, color 0.3s ease;
+  margin: 0;
+}

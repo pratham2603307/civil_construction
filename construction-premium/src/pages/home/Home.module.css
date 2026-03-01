@@ -1,0 +1,42 @@
+:root {
+  --yellow: #ffb600;
+  --black: #1a1a1a;
+  --white: #ffffff;
+  --gray: #777;
+}
+
+.home {
+  padding-top: 120px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* any additional page-specific tweaks can go here */
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .serviceGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 2rem;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+}

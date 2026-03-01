@@ -1,0 +1,53 @@
+:root {
+  --yellow: #ffb600;
+  --black: #1a1a1a;
+  --white: #ffffff;
+}
+
+/* Fullscreen Overlay */
+.loaderWrapper {
+  position: fixed;
+  inset: 0;
+  background: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.fadeOut {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Loader Content */
+.loader {
+  text-align: center;
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.loader h2 {
+  margin-top: 20px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  color: var(--yellow);
+}
+
+/* Rotating Border Spinner */
+.spinner {
+  width: 70px;
+  height: 70px;
+  border: 6px solid #333;
+  border-top: 6px solid var(--yellow);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
