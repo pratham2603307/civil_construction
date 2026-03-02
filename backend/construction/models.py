@@ -13,7 +13,7 @@ class Project(models.Model):
     title = models.CharField(max_length=200)
     category = models.CharField(max_length=100, choices=CATEGORY_CHOICES)
     address = models.CharField(max_length=250)
-    image = models.URLField()
+    image = models.ImageField(upload_to='projects/')
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
